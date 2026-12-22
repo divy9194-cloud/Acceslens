@@ -1,0 +1,8 @@
+{
+  "name": "accesslens",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/a11y.test.js",
+    "start": "npx vercel dev"
+  }
+}
